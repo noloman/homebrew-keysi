@@ -13,8 +13,8 @@
 # those. A tap needs no permission from anyone and installs identically; see
 # marketing/copy/directories.md for when to revisit the core repo.
 cask "keysi" do
-  version "1.0.43"
-  sha256 "66a93f7b2bb5d2bbfb617ae4046894d1f33ebda35911d01ccbc403d959604cad"
+  version "1.0.44"
+  sha256 "048e523dfceb6e3af40184e36cec385fad27adc41cf58946256309c22deda732"
 
   # The DMG the GitHub Release serves, which is the same artifact the
   # site's Download button hands out. No `verified:` — Homebrew 7 deprecated
